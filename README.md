@@ -102,7 +102,7 @@ The notebook is organised in numbered sections:
 ## Citation
 
 If you use this code in academic work, please cite the original publication
-(...).
+(bioRxiv 2026.05.15.725440; doi: https://doi.org/10.64898/2026.05.15.725440).
 
 ---
 
